@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A1E40"/>
+      <stop offset="100%" stop-color="#040B18"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <radialGradient id="platter" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#CA8A04"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="42" fill="url(#bg)" stroke="url(#border)" stroke-width="8"/>
+  <!-- Gear behind top-right -->
+  <g transform="translate(182,78)" fill="#38BDF8" opacity="0.9">
+    <circle cx="0" cy="0" r="34"/>
+    <rect x="-7" y="-44" width="14" height="88" rx="3"/>
+    <rect x="-7" y="-44" width="14" height="88" rx="3" transform="rotate(45)"/>
+    <rect x="-7" y="-44" width="14" height="88" rx="3" transform="rotate(90)"/>
+    <rect x="-7" y="-44" width="14" height="88" rx="3" transform="rotate(135)"/>
+    <circle cx="0" cy="0" r="16" fill="#081630"/>
+  </g>
+  <!-- Hard Drive Chassis -->
+  <rect x="38" y="54" width="136" height="162" rx="14" fill="url(#body)" stroke="#334155" stroke-width="5"/>
+  <!-- Corner Screws -->
+  <circle cx="52" cy="68" r="4.5" fill="#475569"/>
+  <circle cx="160" cy="68" r="4.5" fill="#475569"/>
+  <circle cx="52" cy="202" r="4.5" fill="#475569"/>
+  <circle cx="160" cy="202" r="4.5" fill="#475569"/>
+  <!-- Platter -->
+  <circle cx="106" cy="116" r="48" fill="url(#platter)" stroke="#475569" stroke-width="3"/>
+  <circle cx="106" cy="116" r="16" fill="#334155" stroke="#94A3B8" stroke-width="3"/>
+  <circle cx="106" cy="116" r="6" fill="#E2E8F0"/>
+  <!-- Read/Write Actuator Arm -->
+  <path d="M56 190 L88 134 L100 140 L72 196 Z" fill="#1E293B" stroke="#FACC15" stroke-width="2.5"/>
+  <circle cx="64" cy="188" r="10" fill="url(#accent)" stroke="#1E293B" stroke-width="2.5"/>
+  <!-- Status LED bar -->
+  <rect x="116" y="184" width="44" height="14" rx="4" fill="#0F172A"/>
+  <circle cx="126" cy="191" r="4" fill="#22C55E"/>
+  <circle cx="138" cy="191" r="4" fill="#38BDF8"/>
+  <circle cx="150" cy="191" r="4" fill="#FACC15"/>
+</svg>

@@ -1,0 +1,17 @@
+ALL-IN-ONE MANUAL HDD REPAIR TOOL v1.0
+END-USER LICENSE & HARDWARE SAFETY NOTICE
+
+1. SOFTWARE OVERVIEW
+All-In-One Manual HDD Repair Tool is a Windows x64 technician workstation for hard disk diagnostics, S.M.A.R.T. analysis, Victoria/MHDD-style surface scanning, raw LBA hex inspection, bad-sector resilient disk imaging, file signature recovery, PCB ROM/BIOS binary inspection, USB-TTL serial terminal communication, and low-level wiping.
+
+2. ADMINISTRATOR PRIVILEGES
+Direct access to Windows physical disks (\\.\PhysicalDriveN) and ATA/SAT Pass-Through commands requires Windows Administrator privileges. The application automatically prompts for UAC elevation on launch.
+
+3. DATA SAFETY DISCLAIMER
+Low-level disk operations (including Zero-Fill / Pattern Wipe, raw imaging restore, and TTL terminal service commands) can permanently erase or alter drive data.
+- Always back up critical data and PCB ROM dumps before performing repair operations.
+- The active Windows OS boot drive is protected from destructive wipe actions inside this utility.
+- Vendor-locked platter Service Area (SA) firmware writes require dedicated lab hardware controllers or external SPI/TTL programmers.
+
+4. WARRANTY
+This software is provided "AS IS" without warranty of any kind. The user assumes full responsibility for hardware and data safety during manual repair operations.
