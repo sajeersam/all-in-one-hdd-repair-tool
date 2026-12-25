@@ -2,8 +2,9 @@
 
 Professional Windows desktop application for hard disk diagnostics, S.M.A.R.T. monitoring, Victoria/MHDD-style surface scanning, raw LBA hex inspection, bad-sector resilient imaging, file signature recovery, PCB ROM/BIOS inspection, USB-TTL COM terminal communication, and safe low-level wiping.
 
-## Installer File
-- **Windows Setup Installer**: `dist/AllInOne-HDD-Repair-Tool-Setup-v1.0.exe`
+## Download Windows Installer
+- **[Download AllInOne-HDD-Repair-Tool-Setup-v1.0.exe (63 MB)](https://github.com/sajeersam/all-in-one-hdd-repair-tool/raw/main/releases/AllInOne-HDD-Repair-Tool-Setup-v1.0.exe)** (`releases/AllInOne-HDD-Repair-Tool-Setup-v1.0.exe`)
+  - SHA-256: `67b01517063c030ce5f1b83d115bb548c9ef8f16e566a06d9bc7dc8f18aba600`
   - Self-contained 64-bit Windows installer (no separate .NET runtime download required)
   - Installs to `C:\Program Files\All-In-One Manual HDD Repair Tool\`
   - Creates Start Menu & Desktop shortcuts and registers cleanly in Windows Add/Remove Programs with `Uninstall.exe`
